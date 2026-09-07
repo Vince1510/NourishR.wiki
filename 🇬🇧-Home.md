@@ -1,4 +1,4 @@
-# 🇬🇧 Welcome to NourishR!
+# Welcome to NourishR!
 
 ## Information
 
